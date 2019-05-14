@@ -18,3 +18,5 @@ The fix is something like:
 - network-2.3.2.1 fixes http://hdiff.luite.com/cgit/network/diff?id=2.3.2.1&id2=2.3.2.0
 - following 2.4.0.0 regresses http://hdiff.luite.com/cgit/network/diff?id=2.4.0.0&id2=2.3.2.1
 - and fixed in 2.4.2.1 http://hdiff.luite.com/cgit/network/diff?id=2.4.2.1&id2=2.4.2.0
+
+See https://github.com/haskell-infra/hackage-trustees/issues/67
